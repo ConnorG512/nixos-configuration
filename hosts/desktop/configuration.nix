@@ -110,7 +110,7 @@
       in
       {
         audio = {
-          plugins = [ "audio" "jack" "pulse" "alsa" ];
+          plugins = [ "audio" "pulse" "alsa" ];
           clockRate = 44100;
           hiddenPorts = [
             "alsa_output.pci-0000_08_00.1.pro-output-0"

@@ -88,13 +88,11 @@ in
       services.avahi = {
         enable = true;
         nssmdns4 = true;
-        publish = {
-          enable = true;
-          addresses = true;
-          domain = true;
-          hinfo = true;
-          userServices = true;
-          workstation = true;
+        settings.publish = {
+          publish-domain = true;
+          publish-addresses = true;
+          publish-hinfo = true;
+          publish-workstation = true;
         };
       };
     })
