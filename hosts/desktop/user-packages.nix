@@ -52,7 +52,6 @@ with pkgs; [
 
   # Entertainment:
   mpv
-  feh
 
   # Containerisation:
   podman
