@@ -27,6 +27,7 @@ with pkgs; [
   strace
   scanmem
   cloc
+  imhex
 
   # Gaming:
   luanti
