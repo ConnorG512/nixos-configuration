@@ -18,13 +18,13 @@
 
       # Image
       "image/png" = [
-        "feh.desktop"
+        "org.kde.gwenview.desktop"
         "krita.desktop"
         "firefox.desktop"
       ];
 
       "image/jpeg" = [
-        "feh.desktop"
+        "org.kde.gwenview.desktop"
         "krita.desktop"
         "firefox.desktop"
       ];

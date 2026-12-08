@@ -1,19 +1,10 @@
 { config
 , lib
-, pkgs
 , ...
 }:
 
 let
   cfg = config.systemConfiguration.multimedia.audio;
-
-  # Functions:
-  enablePlugins =
-    pluginList:
-    lib.genAttrs pluginList (name: {
-      enable = true;
-    });
-
 in
 {
   options.systemConfiguration.multimedia.audio = {
@@ -21,14 +12,12 @@ in
       type = lib.types.listOf (
         lib.types.enum [
           "audio"
-          "jack"
           "pulse"
           "alsa"
         ]
       );
       default = [
         "audio"
-        "jack"
         "pulse"
         "alsa"
       ];

@@ -1,4 +1,4 @@
-{ pkgs, inputs, ... }:
+{ pkgs, pkgsStableUnfree, inputs, ... }:
 
 with pkgs; [
   # Utility:
@@ -27,6 +27,7 @@ with pkgs; [
   strace
   scanmem
   cloc
+  imhex
 
   # Gaming:
   luanti
@@ -52,7 +53,6 @@ with pkgs; [
 
   # Entertainment:
   mpv
-  feh
 
   # Containerisation:
   podman
@@ -61,7 +61,7 @@ with pkgs; [
   podman-tui
 
   # Communication:
-  discord
+  pkgsStableUnfree.discord
   irssi
 
   wayvr
