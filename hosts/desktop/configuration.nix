@@ -60,6 +60,7 @@
 
     "${self}/modules/services/searx.nix"
     "${self}/modules/services/sunshine.nix"
+    "${self}/modules/services/wivrn.nix"
     "${self}/modules/user.nix"
   ];
 
