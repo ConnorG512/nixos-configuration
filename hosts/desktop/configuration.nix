@@ -48,6 +48,7 @@
     "${self}/modules/apps/gamescope.nix"
     "${self}/modules/apps/podman.nix"
     "${self}/modules/apps/machine-vm.nix"
+    "${self}/modules/apps/k3b.nix"
 
     "${self}/modules/apps/nvf/nvf.nix"
     "${self}/modules/apps/nvf/vim/vim.nix"
@@ -60,6 +61,7 @@
 
     "${self}/modules/services/searx.nix"
     "${self}/modules/services/sunshine.nix"
+    "${self}/modules/services/wivrn.nix"
     "${self}/modules/user.nix"
   ];
 
