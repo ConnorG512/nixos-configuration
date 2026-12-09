@@ -1,4 +1,4 @@
-{ pkgs, inputs, ... }:
+{ pkgs, pkgsStableUnfree, inputs, ... }:
 
 with pkgs; [
   # Utility:
@@ -61,7 +61,7 @@ with pkgs; [
   podman-tui
 
   # Communication:
-  discord
+  pkgsStableUnfree.discord
   irssi
 
   wayvr

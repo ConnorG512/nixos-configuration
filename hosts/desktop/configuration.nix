@@ -2,7 +2,7 @@
 # your system.  Help is available in the configuration.nix(5) man page
 # and in the NixOS manual (accessible by running ‘nixos-help’).
 
-{ self, pkgs, inputs, ... }:
+{ self, pkgs, pkgsStableUnfree, inputs, ... }:
 {
   # Enable NixOS experimental features.
   nix.settings.experimental-features = [
@@ -74,7 +74,7 @@
     user = {
       name = "connor";
       groupList = [ "users" "wheel" "networkmanager" "libvirtd" "podman" "gamemode" ];
-      userPackageList = (import ./user-packages.nix) { inherit pkgs inputs; };
+      userPackageList = (import ./user-packages.nix) { inherit pkgs pkgsStableUnfree inputs; };
       configFileList = (import ./config-files.nix) { inherit self; };
     };
     network = {
