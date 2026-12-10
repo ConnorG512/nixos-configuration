@@ -32,16 +32,36 @@
       # Audio
       "audio/mp4" = [
         "audacious.desktop"
-        "termusic.desktop"
+        "vlc.desktop"
       ];
 
       "audio/mp3" = [
         "audacious.desktop"
-        "termusic.desktop"
+        "vlc.desktop"
+      ];
+
+      "audio/flac" = [
+        "audacious.desktop"
+        "vlc.desktop"
       ];
 
       # Video
       "video/mp4" = [
+        "vlc.desktop"
+        "firefox.desktop"
+      ];
+      
+      "video/webm" = [
+        "vlc.desktop"
+        "firefox.desktop"
+      ];
+      
+      "video/x-matroska" = [
+        "vlc.desktop"
+        "firefox.desktop"
+      ];
+
+      "video/quicktime" = [
         "vlc.desktop"
         "firefox.desktop"
       ];
