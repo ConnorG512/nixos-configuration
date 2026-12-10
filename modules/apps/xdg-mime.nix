@@ -31,15 +31,18 @@
 
       # Audio
       "audio/mp4" = [
+        "audacious.desktop"
         "termusic.desktop"
       ];
 
       "audio/mp3" = [
+        "audacious.desktop"
         "termusic.desktop"
       ];
 
       # Video
       "video/mp4" = [
+        "vlc.desktop"
         "firefox.desktop"
       ];
 
