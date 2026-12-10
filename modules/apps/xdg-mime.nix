@@ -32,17 +32,14 @@
       # Audio
       "audio/mp4" = [
         "termusic.desktop"
-        "mpv.desktop"
       ];
 
       "audio/mp3" = [
         "termusic.desktop"
-        "mpv.desktop"
       ];
 
       # Video
       "video/mp4" = [
-        "mpv.desktop"
         "firefox.desktop"
       ];
 

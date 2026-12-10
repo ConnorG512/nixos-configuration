@@ -15,14 +15,14 @@ in
       type = lib.types.bool;
       default = true;
       description = "Enable modern Unix alternatvies.";
-      example = with pkgs; [ mpv ];
+      example = with pkgs; [ vlc];
     };
 
     extraPackages = lib.mkOption {
       type = lib.types.listOf lib.types.package;
       default = [ ];
       description = "Extra system packages to provide.";
-      example = with pkgs; [ mpv ];
+      example = with pkgs; [ vlc ];
     };
   };
 
@@ -60,9 +60,11 @@ in
         icoutils
 
         tldr
-
+        
         yazi
         ghostty
+        
+        vlc
 
         man
         man-pages

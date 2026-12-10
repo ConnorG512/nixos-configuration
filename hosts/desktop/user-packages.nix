@@ -7,7 +7,6 @@ with pkgs; [
   hdparm
   vulkan-tools
   patchelfUnstable
-  mpvpaper
   keepassxc
   gparted
   cava
@@ -50,9 +49,6 @@ with pkgs; [
   libreoffice-qt6
   blender
   obsidian
-
-  # Entertainment:
-  mpv
 
   # Containerisation:
   podman
